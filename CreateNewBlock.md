@@ -38,7 +38,7 @@ Blockly.Language.custom_read = {
     this.setColour(230);
 	this.appendDummyInput("")
 	    .appendTitle("CustomRead PIN#")
-	    .appendTitle(new Blockly.FieldDropdown(profile.arduino.digital), "PIN");
+	    .appendTitle(new Blockly.FieldDropdown(profile.default.digital), "PIN");
     this.setOutput(true, Boolean);
     this.setTooltip('input block');
   }
@@ -49,9 +49,11 @@ follow [How to define new blocks](http://code.google.com/p/blockly/wiki/Defining
 
 BlocklyDuino provide several parameters that helps define Arduino related PINs and ports:
 
-* profile.arduino.digital : define default digital pins 
-* profile.arduino.analog : define default analog pins
-* profile.arduino.analog : define default serial port
+* profile.default.digital : define default digital pins 
+* profile.default.analog : define default analog pins
+* profile.default.analog : define default serial port
+
+You can add new board profile in Arduino.js.
 
 Check [How to define new blocks](http://code.google.com/p/blockly/wiki/DefiningBlocks) in Blockly wiki for detail.
 
