@@ -9,5 +9,9 @@ Follow the [Getting Started Guide](http://arduino.cc/en/Guide/HomePage) from off
 
 ### Examples
 
-* [Make buildin LED Blink] (https://plus.google.com/b/111979846292233941175/111979846292233941175/posts/evnTj9NfFjV) v.s. General Arduino [Lesson 1](http://www.ladyada.net/learn/arduino/lesson1.html) and [Lesson 2](http://www.ladyada.net/learn/arduino/lesson2.html)
-* [Make Potentiometer controled Servo](https://plus.google.com/b/111979846292233941175/111979846292233941175/posts/MSLTf8b8PU6)
+* Make buildin LED Blink [video] (https://plus.google.com/b/111979846292233941175/111979846292233941175/posts/evnTj9NfFjV) [Source Block](http://www.gasolin.idv.tw/public/blockly/demos/blocklyduino/index.html?url=/public/blockly/demos/blocklyduino/examples/blink.xml) (v.s. General Arduino [Lesson 1](http://www.ladyada.net/learn/arduino/lesson1.html) and [Lesson 2])(http://www.ladyada.net/learn/arduino/lesson2.html)
+* Make Potentiometer controled Servo [Video](https://plus.google.com/b/111979846292233941175/111979846292233941175/posts/MSLTf8b8PU6) [Source Block](http://www.gasolin.idv.tw/public/blockly/demos/blocklyduino/index.html?url=/public/blockly/demos/blocklyduino/examples/blink.xml)
+
+### For developer
+
+* [How to create new BlocklyDuino Block](https://github.com/gasolin/BlocklyDuino/wiki/CreateNewBlock)
