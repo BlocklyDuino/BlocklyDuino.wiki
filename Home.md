@@ -14,6 +14,8 @@ Follow the [Getting Started Guide](http://arduino.cc/en/Guide/HomePage) from off
 * Make Rotary Angle controled Servo 
   [Video](https://plus.google.com/b/111979846292233941175/111979846292233941175/posts/MSLTf8b8PU6)/[Block](http://www.gasolin.idv.tw/public/blockly/demos/blocklyduino/index.html?url=/public/blockly/demos/blocklyduino/examples/blink.xml)
 
+* Grove block usage can be referenced from http://www.seeedstudio.com/document/Grove%20Starter%20Kit.pdf
+
 ### For developer
 
 * [How to create new BlocklyDuino Block](https://github.com/gasolin/BlocklyDuino/wiki/CreateNewBlock)
