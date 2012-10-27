@@ -23,7 +23,7 @@ Note that once you create a new block, you have to explicitly declare the block 
 
 ### Define a new block
 
-Open /blockly/demos/blocklyduino/arduino/custom.js . This is a full functional declaration file that responsible for:
+Open /blockly/generators/arduino/custom.js . This is a full functional declaration file that responsible for:
 
 * Declare functional block
 * Generate Arduino code
