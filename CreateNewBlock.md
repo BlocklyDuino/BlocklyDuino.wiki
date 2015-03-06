@@ -30,7 +30,8 @@ Open /blockly/generators/arduino/custom.js . This is a full functional declarati
 
 The read block looks like this
 
-```//define read block
+```
+//define read block
 Blockly.Language.custom_read = {
   category: 'Custom',
   helpUrl: '',
@@ -59,7 +60,8 @@ Check [How to define new blocks](http://code.google.com/p/blockly/wiki/DefiningB
 
 ### Generate code
 
-```Blockly.Arduino.custom_write = function() {
+```
+Blockly.Arduino.custom_write = function() {
   var dropdown_pin = this.getTitleValue('PIN');
   var value_num = Blockly.Arduino.valueToCode(this, 'NUM', Blockly.Arduino.ORDER_ATOMIC);
   value_num = value_num.replace('(','').replace(')','');
@@ -77,14 +79,16 @@ There are three kinds of definitions can be put before real code:
 
 For example, to generate the code for servo motor, we need
 
-```Blockly.Arduino.definitions_['define_custom_read'] = '#include &lt;Servo.h&gt;\n';
+```
+Blockly.Arduino.definitions_['define_custom_read'] = '#include &lt;Servo.h&gt;\n';
 Blockly.Arduino.definitions_['var_custom_read'+dropdown_pin] = 'Servo servo_'+dropdown_pin+';\n';
 Blockly.Arduino.setups_['setup_custom_read_'+dropdown_pin] = 'servo_'+dropdown_pin+'.attach('+dropdown_pin+');\n';
 ```
 
 To drag a Servo move blcok into workspace, it will generate following source:
 
-```#include <Servo.h>
+```
+#include <Servo.h>
 
 Servo servo_1;
 
