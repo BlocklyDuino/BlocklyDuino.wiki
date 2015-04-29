@@ -1,3 +1,10 @@
+# NOTE: This page is outdated as of the update of BlocklyDuino to the newest Blockly in early 2015. There is no longer a "keepers" section. 
+[Hopefully it will be updated soon!]
+
+
+***
+
+
 Creating a new arduino block contains three step work:
 
 1. Define a new block 
