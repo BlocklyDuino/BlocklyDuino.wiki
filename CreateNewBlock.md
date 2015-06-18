@@ -180,7 +180,7 @@ BlocklyDuino provide several parameters that helps define Arduino related PINs a
 
 You can add new board profile in Arduino.js.
 
-Check [How to define new blocks](http://code.google.com/p/blockly/wiki/DefiningBlocks) in Blockly wiki for detail.
+Check [How to define new blocks](https://developers.google.com/blockly/custom-blocks/overview) in Blockly wiki for detail.
 
 #### Generate code
 
