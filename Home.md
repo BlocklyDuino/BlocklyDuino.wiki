@@ -1,6 +1,6 @@
 ### Learning Arduino through BlocklyDuino
 
-To get started, you can link to [BlocklyDuino online demo](http://www.gasolin.idv.tw/public/blockly/apps/blocklyduino/index.html) and see what BlocklyDuino provides.
+To get started, you can use [BlocklyDuino online](https://blocklyduino.github.io/BlocklyDuino/blockly/apps/blocklyduino/) in your web browser. Alternatively, the tool can be downloaded directly to your PC and used in a web browser [offline](https://github.com/BlocklyDuino/BlocklyDuino#run-locally-on-your-web-browser)
 
 ### Working with real device
 Currently you have to install Arduino IDE and paste the source into it, then upload the code to the Arduino compatible devices.
